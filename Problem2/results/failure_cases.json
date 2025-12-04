@@ -1,0 +1,386 @@
+[
+  {
+    "index": 0,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 1,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 2,
+    "case_type": "both_fail"
+  },
+  {
+    "index": 3,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 4,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 5,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 6,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 7,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 8,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 9,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 10,
+    "case_type": "both_fail"
+  },
+  {
+    "index": 11,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 12,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 13,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 14,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 15,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 16,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 17,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 18,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 19,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 20,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 21,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 22,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 23,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 24,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 25,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 26,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 27,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 28,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 29,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 30,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 31,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 32,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 33,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 34,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 35,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 36,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 37,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 38,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 39,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 40,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 41,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 42,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 43,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 44,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 45,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 46,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 47,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 48,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 49,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 50,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 53,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 54,
+    "case_type": "both_fail"
+  },
+  {
+    "index": 55,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 56,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 57,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 58,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 59,
+    "case_type": "both_fail"
+  },
+  {
+    "index": 60,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 61,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 62,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 63,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 64,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 65,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 67,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 68,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 69,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 70,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 71,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 72,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 73,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 74,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 75,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 76,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 77,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 78,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 79,
+    "case_type": "both_fail"
+  },
+  {
+    "index": 80,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 81,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 82,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 83,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 84,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 85,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 86,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 87,
+    "case_type": "both_fail"
+  },
+  {
+    "index": 88,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 89,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 90,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 91,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 92,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 93,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 94,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 95,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 96,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 98,
+    "case_type": "hm_success_reg_fail"
+  },
+  {
+    "index": 99,
+    "case_type": "hm_success_reg_fail"
+  }
+]
